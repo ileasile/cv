@@ -1,0 +1,89 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[margin=1.45cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{parskip}
+
+\pdfgentounicode=1
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.2em, itemsep=0.2em, topsep=0.25em, parsep=0em}
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\pagestyle{empty}
+
+\newcommand{\entry}[4]{
+  \textbf{#1}\hfill #2\\
+  \textit{#3}\hfill \textit{#4}\par
+}
+
+\begin{document}
+
+{\LARGE \textbf{Ilya Muradyan}}\\[-0.1em]
+Berlin, Germany \\
+\href{mailto:ileasile.original@gmail.com}{ileasile.original@gmail.com}
+\;|\;
++49 1525 8475089
+\;|\;
+\href{https://github.com/ileasile}{github.com/ileasile}
+\;|\;
+\href{https://www.linkedin.com/in/ilya-muradyan-215b43212/}{linkedin.com/in/ilya-muradyan-215b43212}
+
+\vspace{0.4em}
+{\large Engineering Lead | Developer Tooling | Interactive Systems}
+
+\section*{Summary}
+Engineering Lead focused on developer tooling, interactive systems, and IDE tooling.
+Currently leading Kotlin Notebook at JetBrains after building the team from scratch and owning roadmap, architecture, execution, and cross-team coordination across IDE and Kotlin compiler stakeholders. Experienced in platform design and integration-heavy product development across IntelliJ IDEA, Jupyter, and the Kotlin ecosystem.
+
+\section*{Experience}
+
+\entry{JetBrains}{Berlin, Germany}{Engineering Lead}{Sep 2023 -- Present}
+\begin{itemize}
+  \item Built the Kotlin Notebook team from scratch, starting with an intern personally hired and mentored, then growing the team through external hiring and internal transfers.
+  \item Owned delivery planning, prioritization, architecture, performance reviews, and cross-team coordination.
+  \item Mentored junior and mid-level engineers, helping them ramp up in the IntelliJ Platform and Kotlin tooling ecosystem.
+  \item Led the evolution of Kotlin Notebook as an interactive environment for JVM developers.
+  \item Built and evolved the platform and API for library authors and integrations, enabling richer notebook ecosystem support and smoother adoption of third-party libraries.
+  \item Raised notebook quality and stability by introducing UI-test discipline into CI workflows and normalizing that practice across the team.
+\end{itemize}
+
+\entry{JetBrains}{St. Petersburg, Russia $\to$ Berlin, Germany}{Software Engineer}{Nov 2019 -- Sep 2023}
+\begin{itemize}
+  \item Worked on core Kotlin Notebook and Kotlin Jupyter kernel capabilities, including interactive code execution, code insight, dependency management, rendering, and integration APIs.
+  \item Contributed to cross-ecosystem notebook integrations and user-facing improvements, including DataFrame and Kandy rendering.
+\end{itemize}
+
+\entry{TradingView}{Rostov-on-Don, Russia}{Software Engineer}{Sep 2018 -- Oct 2019}
+\begin{itemize}
+  \item Contributed to the design and implementation of the Pine Script DSL as part of a small team, shipping version 4 of the language.
+\end{itemize}
+
+\entry{Zuzex}{Rostov-on-Don, Russia}{Software Engineer}{Jul 2017 -- Aug 2018}
+\begin{itemize}
+  \item Delivered custom software and applied R\&D-style engineering work across multiple languages and problem domains.
+\end{itemize}
+
+\section*{Skills}
+Programming languages: Kotlin \textbullet\ Java \textbullet\ Python \textbullet\ JavaScript \\
+Platforms and domains: IntelliJ Platform \textbullet\ Jupyter Ecosystem \textbullet\ Developer Tooling \textbullet\ IDE Integrations \textbullet\ Interactive Systems \\
+Leadership and design: API Design \textbullet\ Architecture \textbullet\ Technical Leadership \textbullet\ Mentoring \textbullet\ Cross-Team Coordination
+
+\section*{Languages}
+English (Fluent) \textbullet\ German (Intermediate) \textbullet\ Russian (Native)
+
+
+\section*{Education}
+\entry{Southern Federal University}{Rostov-on-Don}{B.Sc. in Applied Mathematics and Computer Science, with honors}{2014 -- 2018}
+
+% ---------- Optional section for a longer version ----------
+% \section*{Additional Highlights}
+% \begin{itemize}
+%   \item Participated in public technical content such as an Advent of Code stream.
+%   \item Available upon request: selected open-source contributions, talks, and writing samples.
+% \end{itemize}
+
+\end{document}
